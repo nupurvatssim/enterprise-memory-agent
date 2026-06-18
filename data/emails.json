@@ -1,0 +1,62 @@
+[
+  {
+    "id": "email-001",
+    "subject": "Approval: Budget increase for Q1 AKS migration infrastructure",
+    "from": "cfo@contoso.com",
+    "to": ["pm@contoso.com", "alice@contoso.com"],
+    "project": "project-phoenix",
+    "body": "I approve the additional $50,000 budget for Q1 infrastructure as requested for Project Phoenix. Please proceed with the AKS cluster provisioning and Azure Container Registry setup. Reserve capacity for the new node pools covering Dev/Test, Staging, and Production environments. Ensure procurement raises POs before December 15th. This approval covers infrastructure only — additional headcount requests require a separate process.",
+    "date": "2025-12-01",
+    "tags": ["approval", "budget", "finance", "approved", "migration"]
+  },
+  {
+    "id": "email-002",
+    "subject": "RE: Request to skip security review for Phoenix AKS production promotion",
+    "from": "ciso@contoso.com",
+    "to": ["pm@contoso.com"],
+    "project": "project-phoenix",
+    "body": "This request is rejected. Security review is mandatory for all production workload migrations per Contoso policy CP-SEC-004. The production cutover date must be pushed until the security review is completed and sign-off is obtained from the security team. I am happy to prioritise the review if the team submits the AKS security baseline documentation by December 10th.",
+    "date": "2025-11-30",
+    "tags": ["rejection", "security", "rejected", "migration", "aks"]
+  },
+  {
+    "id": "email-003",
+    "subject": "Approval: AKS selected as container orchestration platform for Project Phoenix",
+    "from": "cto@contoso.com",
+    "to": ["alice@contoso.com", "charlie@contoso.com"],
+    "project": "project-phoenix",
+    "body": "Approved. The architecture board has reviewed and approved Azure Kubernetes Service (AKS) as the container orchestration platform for Project Phoenix. This decision aligns with our cloud-first modernisation strategy. Please ensure container migration standards are documented and the Azure Container Registry is set up before the end of November. The AKS selection decision is effective immediately.",
+    "date": "2025-11-12",
+    "tags": ["approval", "aks", "architecture", "approved", "kubernetes"]
+  },
+  {
+    "id": "email-004",
+    "subject": "Action Required: AKS proof-of-concept due December 15",
+    "from": "alice@contoso.com",
+    "to": ["bob@contoso.com"],
+    "project": "project-phoenix",
+    "body": "Hi Bob, as agreed in the Architecture Review Board meeting, you are the owner of the AKS proof-of-concept for Project Phoenix. The PoC must demonstrate: Azure AD Workload Identity integration, cluster autoscaling under load, and Helm-based service deployment. Please have a demo-ready environment by December 15th. Let me know if you need access to the Azure subscription or node pool quota increase.",
+    "date": "2025-11-16",
+    "tags": ["action", "aks", "poc", "deadline", "migration"]
+  },
+  {
+    "id": "email-005",
+    "subject": "RE: On-call rotation for Project Phoenix go-live",
+    "from": "alice@contoso.com",
+    "to": ["bob@contoso.com", "charlie@contoso.com", "diana@contoso.com"],
+    "project": "project-phoenix",
+    "body": "The on-call rotation for Phoenix go-live is confirmed: Week 1 (Jan 6-12): Bob. Week 2 (Jan 13-19): Charlie. Week 3 (Jan 20-26): Diana. Week 4 (Jan 27-Feb 2): Alice. All on-call engineers must have the PagerDuty app installed and the AKS cluster alert escalation policy configured before December 20th.",
+    "date": "2025-12-10",
+    "tags": ["on-call", "operations", "go-live", "rotation", "phoenix"]
+  },
+  {
+    "id": "email-006",
+    "subject": "Approval: Release of Phoenix v0.9 to staging environment",
+    "from": "pm@contoso.com",
+    "to": ["alice@contoso.com", "bob@contoso.com"],
+    "project": "project-phoenix",
+    "body": "I approve the migration of Phoenix v0.9 workloads to the staging AKS cluster. QA has signed off on the regression test suite (pass rate 98.4%). The staging migration window is December 12th, 10:00-14:00 UTC. Please notify the QA team 30 minutes before migration begins. Production cutover date remains January 6th pending security sign-off.",
+    "date": "2025-12-09",
+    "tags": ["approval", "release", "staging", "approved", "migration"]
+  }
+]

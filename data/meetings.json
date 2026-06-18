@@ -1,0 +1,74 @@
+[
+  {
+    "id": "meet-001",
+    "title": "Architecture Review Board — November 2025",
+    "project": "project-phoenix",
+    "date": "2025-11-15",
+    "attendees": ["alice@contoso.com", "bob@contoso.com", "charlie@contoso.com", "cto@contoso.com"],
+    "summary": "Reviewed the AKS platform proposal and container migration strategy for Project Phoenix. The board approved AKS as the target orchestration platform and Helm as the packaging standard. Key concerns raised: cluster multi-tenancy, workload identity configuration, and the PoC timeline. Bob assigned as owner of the AKS PoC.",
+    "decisions": [
+      "Use Azure Kubernetes Service (AKS) as the container orchestration platform",
+      "Use Helm for all service packaging and deployment",
+      "Bob (bob@contoso.com) to deliver AKS PoC by December 15th"
+    ],
+    "actions": ["action-001", "action-002"],
+    "tags": ["architecture", "review", "approval", "aks", "kubernetes"]
+  },
+  {
+    "id": "meet-002",
+    "title": "Migration Approval Meeting — Project Phoenix",
+    "project": "project-phoenix",
+    "date": "2025-12-05",
+    "attendees": ["security-team@contoso.com", "alice@contoso.com", "pm@contoso.com", "cto@contoso.com"],
+    "summary": "Formal migration approval meeting for Project Phoenix. CTO approved the phased migration of on-premises workloads to AKS. Security team reviewed the AKS security baseline — Azure AD Workload Identity is mandatory, static credentials are blocked. Migration will proceed in three phases: Dev/Test (Dec), Staging (Jan), Production (Feb). Security sign-off required before each phase promotion.",
+    "decisions": [
+      "Phased migration approved: Dev/Test → Staging → Production",
+      "Azure AD Workload Identity mandatory for all pods",
+      "Security sign-off required before each environment promotion"
+    ],
+    "actions": ["action-003"],
+    "tags": ["migration", "approval", "security", "aks", "phased"]
+  },
+  {
+    "id": "meet-003",
+    "title": "Sprint Planning — Phoenix Sprint 8",
+    "project": "project-phoenix",
+    "date": "2025-12-02",
+    "attendees": ["alice@contoso.com", "bob@contoso.com", "charlie@contoso.com", "diana@contoso.com"],
+    "summary": "Sprint 8 planning for Project Phoenix. Team committed to 42 story points. Key deliverables: complete container migration standards documentation, AKS PoC completion, staging migration preparation. Diana to lead QA sign-off track. Blockers: Azure subscription quota increase pending approval from FinOps.",
+    "decisions": [
+      "Team commits to 42 story points for Sprint 8",
+      "Diana leads QA sign-off track for staging migration"
+    ],
+    "actions": ["action-004", "action-005"],
+    "tags": ["sprint", "planning", "agile", "migration"]
+  },
+  {
+    "id": "meet-004",
+    "title": "Payments Module Handover Meeting",
+    "project": "project-horizon",
+    "date": "2025-11-29",
+    "attendees": ["bob@contoso.com", "horizon-lead@contoso.com", "cto@contoso.com"],
+    "summary": "Formal handover of the payments module from Team Horizon to Platform Engineering. Bob is the new technical lead. All runbooks, incident history, and codebase access transferred. Outstanding issues: 3 known P2 bugs to be triaged in first sprint. PagerDuty escalation policy updated.",
+    "decisions": [
+      "Bob is the technical lead for the payments module from December 1st",
+      "3 outstanding P2 bugs to be triaged in Platform Engineering Sprint 8"
+    ],
+    "actions": ["action-006"],
+    "tags": ["handover", "payments", "ownership", "platform"]
+  },
+  {
+    "id": "meet-005",
+    "title": "Go-Live Readiness Review — Project Phoenix",
+    "project": "project-phoenix",
+    "date": "2025-12-15",
+    "attendees": ["alice@contoso.com", "pm@contoso.com", "security-team@contoso.com", "bob@contoso.com"],
+    "summary": "Go-live readiness review for Project Phoenix production migration. AKS PoC completed and signed off. Security review in progress — expected completion December 20th. Staging migration scheduled for December 12th (already approved). Production cutover confirmed for January 6th. On-call rotation and migration runbooks are in place.",
+    "decisions": [
+      "Production migration go-live date confirmed: January 6th, 2026",
+      "Security sign-off required before production cutover"
+    ],
+    "actions": ["action-007", "action-008", "action-009"],
+    "tags": ["go-live", "readiness", "review", "migration", "launch"]
+  }
+]

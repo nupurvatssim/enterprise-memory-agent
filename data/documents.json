@@ -1,0 +1,62 @@
+[
+  {
+    "id": "doc-001",
+    "title": "AKS Platform Selection Decision",
+    "project": "project-phoenix",
+    "type": "decision",
+    "content": "We will use Azure Kubernetes Service (AKS) as the container orchestration platform for Project Phoenix. This decision was made after evaluating EKS, GKE, and AKS. AKS was selected for its native Azure AD integration, seamless Azure Monitor observability, managed node pool upgrades, and compatibility with existing Azure networking infrastructure. All new microservices must be containerised and deployed to AKS.",
+    "author": "alice@contoso.com",
+    "date": "2025-11-10",
+    "tags": ["architecture", "aks", "decision", "kubernetes", "containers"]
+  },
+  {
+    "id": "doc-002",
+    "title": "Container Migration Standards",
+    "project": "project-phoenix",
+    "type": "standard",
+    "content": "All services migrated under Project Phoenix must produce OCI-compliant container images stored in Azure Container Registry (ACR). Base images must be approved distroless or Azure-provided images. Helm charts are the required packaging format, with chart versions following semantic versioning. Breaking changes to Helm values require a major chart version bump and a 30-day deprecation notice to consuming teams.",
+    "author": "charlie@contoso.com",
+    "date": "2025-12-08",
+    "tags": ["containers", "standards", "migration", "helm", "acr"]
+  },
+  {
+    "id": "doc-003",
+    "title": "Security Baseline for AKS Workloads",
+    "project": "project-phoenix",
+    "type": "decision",
+    "content": "All workloads deployed to the Project Phoenix AKS cluster must enforce pod security standards at the restricted level. Azure AD Workload Identity is mandatory for pod-level Azure resource access — static credentials are not permitted. All cluster egress must route through the approved Azure Firewall policy. Network policies must restrict pod-to-pod traffic to explicitly declared rules. SIEM integration via Azure Defender for Containers is required before production promotion.",
+    "author": "security-team@contoso.com",
+    "date": "2025-12-06",
+    "tags": ["security", "decision", "aks", "kubernetes", "workload-identity"]
+  },
+  {
+    "id": "doc-004",
+    "title": "Project Phoenix Onboarding Guide",
+    "project": "project-phoenix",
+    "type": "guide",
+    "content": "Welcome to Project Phoenix. This project migrates Contoso's on-premises workloads to Azure Kubernetes Service. The tech stack includes AKS, Azure Container Registry, Helm for packaging, Azure Monitor and Prometheus for observability, and Azure Service Bus for async events. All engineers must complete the Azure AD SSO setup and request access to the shared ACR before committing container images.",
+    "author": "alice@contoso.com",
+    "date": "2025-10-15",
+    "tags": ["onboarding", "guide", "phoenix", "aks", "migration"]
+  },
+  {
+    "id": "doc-005",
+    "title": "Payments Module Ownership Transfer",
+    "project": "project-horizon",
+    "type": "decision",
+    "content": "Ownership of the payments module is transferred from Team Horizon to Team Platform Engineering effective 2025-12-01. Bob (bob@contoso.com) is the new technical lead. All incident escalations for payments should be routed to the platform-engineering PagerDuty schedule.",
+    "author": "cto@contoso.com",
+    "date": "2025-11-28",
+    "tags": ["ownership", "decision", "payments", "platform"]
+  },
+  {
+    "id": "doc-006",
+    "title": "Database Migration Strategy for Project Phoenix",
+    "project": "project-phoenix",
+    "type": "decision",
+    "content": "Transactional databases in Project Phoenix will migrate from on-premises SQL Server to Azure SQL Managed Instance using the Azure Database Migration Service (DMS). Migration will follow a lift-and-shift approach in Phase 1, with schema optimisation deferred to Phase 2. Read replicas will be configured for reporting workloads. All connection strings in migrated services must be updated to use managed identity authentication before go-live.",
+    "author": "alice@contoso.com",
+    "date": "2025-11-05",
+    "tags": ["database", "decision", "migration", "azure-sql", "architecture"]
+  }
+]

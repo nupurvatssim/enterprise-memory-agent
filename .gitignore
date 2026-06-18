@@ -1,0 +1,47 @@
+## .NET gitignore
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+bin/
+obj/
+
+# .NET Core
+*.user
+*.suo
+*.userosscache
+*.sln.docobj
+*.userprefs
+*.ncrunch*
+
+# Visual Studio cache/options directory
+.vs/
+
+# MSTest test results
+TestResults/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Build log
+*.log
+*.tlog
+
+# OS generated
+.DS_Store
+Thumbs.db
+
+# Rider
+.idea/
+
+# User-specific files
+*.rsuser
+
+# Dotnet publish
+publish/

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "team-platform",
+    "name": "Platform Engineering",
+    "lead": "alice@contoso.com",
+    "members": [
+      "alice@contoso.com",
+      "bob@contoso.com",
+      "charlie@contoso.com",
+      "diana@contoso.com"
+    ],
+    "owns": ["project-phoenix", "payments-module", "api-gateway"]
+  },
+  {
+    "id": "team-horizon",
+    "name": "Team Horizon",
+    "lead": "horizon-lead@contoso.com",
+    "members": [
+      "horizon-lead@contoso.com",
+      "eve@contoso.com",
+      "frank@contoso.com"
+    ],
+    "owns": ["project-horizon", "reporting-service"]
+  },
+  {
+    "id": "team-security",
+    "name": "Security Operations",
+    "lead": "ciso@contoso.com",
+    "members": [
+      "ciso@contoso.com",
+      "security-team@contoso.com"
+    ],
+    "owns": ["security-reviews", "siem", "access-management"]
+  }
+]

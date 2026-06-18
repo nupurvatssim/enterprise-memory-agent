@@ -1,0 +1,83 @@
+[
+  {
+    "id": "action-001",
+    "title": "Deliver AKS proof-of-concept with workload identity and autoscaling",
+    "owner": "bob@contoso.com",
+    "project": "project-phoenix",
+    "due": "2025-12-15",
+    "status": "done",
+    "sourceMeeting": "meet-001"
+  },
+  {
+    "id": "action-002",
+    "title": "Document container migration standards and set up ACR repository",
+    "owner": "charlie@contoso.com",
+    "project": "project-phoenix",
+    "due": "2025-11-30",
+    "status": "done",
+    "sourceMeeting": "meet-001"
+  },
+  {
+    "id": "action-003",
+    "title": "Complete security sign-off for Phoenix AKS cluster before production promotion",
+    "owner": "security-team@contoso.com",
+    "project": "project-phoenix",
+    "due": "2025-12-20",
+    "status": "pending",
+    "sourceMeeting": "meet-002"
+  },
+  {
+    "id": "action-004",
+    "title": "Raise Azure subscription quota increase request with FinOps for AKS node pools",
+    "owner": "alice@contoso.com",
+    "project": "project-phoenix",
+    "due": "2025-12-05",
+    "status": "done",
+    "sourceMeeting": "meet-003"
+  },
+  {
+    "id": "action-005",
+    "title": "Complete QA regression sign-off for staging migration",
+    "owner": "diana@contoso.com",
+    "project": "project-phoenix",
+    "due": "2025-12-12",
+    "status": "done",
+    "sourceMeeting": "meet-003"
+  },
+  {
+    "id": "action-006",
+    "title": "Triage 3 outstanding P2 bugs in payments module",
+    "owner": "bob@contoso.com",
+    "project": "project-horizon",
+    "due": "2025-12-15",
+    "status": "pending",
+    "sourceMeeting": "meet-004"
+  },
+  {
+    "id": "action-007",
+    "title": "Confirm production migration runbook and rollback plan with ops team",
+    "owner": "alice@contoso.com",
+    "project": "project-phoenix",
+    "due": "2025-12-22",
+    "status": "pending",
+    "sourceMeeting": "meet-005"
+  },
+  {
+    "id": "action-008",
+    "title": "Configure PagerDuty escalation policy for Phoenix go-live on-call rotation",
+    "owner": "bob@contoso.com",
+    "project": "project-phoenix",
+    "due": "2025-12-20",
+    "status": "pending",
+    "sourceMeeting": "meet-005"
+  },
+  {
+    "id": "action-009",
+    "title": "Update internal wiki with Project Phoenix AKS architecture diagrams before go-live",
+    "owner": "charlie@contoso.com",
+    "project": "project-phoenix",
+    "due": "2025-12-28",
+    "status": "pending",
+    "sourceMeeting": "meet-005"
+  }
+]

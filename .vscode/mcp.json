@@ -1,0 +1,16 @@
+{
+  "servers": {
+    "enterprise-knowledge": {
+      "type": "stdio",
+      "command": "dotnet",
+      "args": [
+        "run",
+        "--project",
+        "C:\\repos\\enterprise-memory-agent\\src"
+      ],
+      "env": {
+        "DATA_PATH": "C:\\repos\\enterprise-memory-agent\\data"
+      }
+    }
+  }
+}
